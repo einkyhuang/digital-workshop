@@ -2,8 +2,15 @@
   "version": 1,
   "feedId": "seo",
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-01T00:57:58+00:00",
+  "updatedAt": "2026-12-02T00:50:13+00:00",
   "dates": [
+    {
+      "date": "2026-12-02",
+      "file": "2026-12-02.json",
+      "summary": "按 11-30 周计划今日无新简报、无发布。日检 warn（仅日期变化），sitemap-insights 30 条不变。11-28 报告的站内 30 条 404 与 7 个空壳产品 URL 仍在，待用户批准修复。四篇成稿仍缺配图，LLM 工具 401/402。无新 P0/P1。",
+      "articleCount": 4,
+      "issueCount": 10
+    },
     {
       "date": "2026-12-01",
       "file": "2026-12-01.json",
