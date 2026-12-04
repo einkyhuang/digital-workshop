@@ -2,8 +2,15 @@
   "version": 1,
   "feedId": "seo",
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-03T00:53:18+00:00",
+  "updatedAt": "2026-12-04T00:51:25+00:00",
   "dates": [
+    {
+      "date": "2026-12-04",
+      "file": "2026-12-04.json",
+      "summary": "今日无新简报、无发布。日检 exit 0（warn，缺 PSI key），sitemap-insights 30 条。站内 30 条 404 与 7 个空壳产品 URL 仍在，待用户批准修复。四篇成稿仍缺配图，LLM 工具 qwen-max 401 / deepseek 402。无新 P0/P1。",
+      "articleCount": 4,
+      "issueCount": 10
+    },
     {
       "date": "2026-12-03",
       "file": "2026-12-03.json",
